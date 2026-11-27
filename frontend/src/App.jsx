@@ -123,6 +123,8 @@ function App() {
   return (
     <main>
       <h1>Catálogo Musical</h1>
+      <p>Gestión de artistas y canciones</p>
+
       
       {!cargando && !errorCarga && (
         <section className="caja-sesion">
