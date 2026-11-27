@@ -1,7 +1,9 @@
+import "dotenv/config";
 import express from "express";
 import cors from "cors";
 import { logger } from "./middleware/logger.js";
 import musicaRouter from "./routes/musica.routes.js";
+
 
 const app = express();
 const PRODUCCION = process.env.NODE_ENV === "production";
